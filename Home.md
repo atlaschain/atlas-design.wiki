@@ -1,1 +1,4 @@
-This wiki contains the design notes for this project.
+Maps are a precious resource. Location is a powerful way to visualise and understand data. However getting data on a map and distributing it in a decentralised manner has been a challenge. We want to makes Geo Data available to all in a decentralised and permanent manner using blockchains. In addition we want to use the blockchain as a proof of record for the existence of the data.
+
+Where would this be useful? There are a lot of scenarios where maintaining geo information on a blockchain becomes useful ranging from ready access to maps in crisis situations to providing an undeniable proof of record of maps of data that is changing over time like climate patterns or forest coverage. Have a look [here](https://github.com/atlaschain/atlas-design/wiki/Usage-Scenarios-for-Atlas-Chain/) for a more detailed exploration of some of the scenarios we could support.
+* * *
