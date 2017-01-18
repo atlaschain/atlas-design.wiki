@@ -8,3 +8,6 @@ There are often situations where two or more private entities agree to share the
 
 ## Exchanging Private Data between a department and its members 
 There are scenarios where entities like the police force or fire force may want to call up a map of an area with certain extra statistics or information that is not publicly available. In this scenario a series of contracts between a department (like the fire force) and its members would be created in which the GIS Data would be encrypted and exchanged. The department would be able to selectively revoke a contract and remove the data access when needed. 
+
+##Creating incentive systems for adding and verifying data on the Atlas Chain
+The Atlas Chain supports the creation of smart contracts that would allow for setting up a reward system and the supporting verification mechanisms in a decentralized manner. The contract could be setup as a bounty by potential consumers of the data with provision for verification / ratification using either independent parties or by other methods (like a "calling card" that can be verified). The entire transaction would be completely decentralized and depending on the use case can be automated to varying degrees of accuracy.
